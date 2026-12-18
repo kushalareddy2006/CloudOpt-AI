@@ -1,0 +1,8 @@
+*.parquet
+*.csv
+*.pkl
+*.joblib
+.env*
+.ipynb_checkpoints/
+outputs/
+__pycache__/
