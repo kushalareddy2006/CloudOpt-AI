@@ -24,3 +24,7 @@ A historical percentile baseline achieved comparable nominal service. The simula
 This is a selection of research notebooks. Use Jupyter with Python, Java and compatible PySpark, NumPy, pandas, scikit-learn and LightGBM versions. Check individual imports for additional dependencies. Set the project and input paths in each configuration cell before running. Use a separate working directory for generated results.
 
 The Azure trace, intermediate tables, trained models, prior experiment outputs and web application are excluded. Some notebooks resume from saved artifacts or depend on other experiments. Running these files alone will not reproduce every result. Stored cell outputs have been cleared.
+
+## Web application
+
+See [application setup and scope](APPLICATION.md) for the [V10 source archive](CloudOpt-V10-source.zip), including the FastAPI backend, React frontend and 33 notebooks.
